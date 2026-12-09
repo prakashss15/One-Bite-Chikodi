@@ -4,6 +4,7 @@ export const restaurant = {
     "CHHM+743 Trimurti Towers, K C Road, opposite Kaveri Hotel, Jai Nagar, Chikkodi, Karnataka 591201",
   phone: "+91 9916448888",
   tel: "tel:+919916448888",
+  instagramHandle: "one_bite_chikodi",
   maps: "https://maps.app.goo.gl/AgJAThtjZaRQcsKH8",
   timezone: "Asia/Kolkata",
   opens: "11:00",

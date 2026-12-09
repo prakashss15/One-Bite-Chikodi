@@ -16,6 +16,7 @@ import {
   Images,
   Asterisk,
   ExternalLink,
+  Instagram,
 } from "lucide-react";
 import { restaurant as r, hours, statusAt } from "./data/restaurant";
 import { photos, cards } from "./data/photos";
@@ -23,6 +24,14 @@ import type { Photo } from "./data/photos";
 import { menu } from "./data/menu";
 import DigitalMenu from "./components/DigitalMenu";
 import { Viewer, type Album } from "./components/Viewer";
+
+function InstagramLink() {
+  return (
+    <a className="textlink" href={`https://www.instagram.com/${r.instagramHandle}/`} target="_blank" rel="noreferrer" aria-label={`Instagram: @${r.instagramHandle}`}>
+      <Instagram size={16} aria-hidden="true" /> @{r.instagramHandle}
+    </a>
+  );
+}
 
 const links = [
   ["home", "Home"],
@@ -387,6 +396,7 @@ export default function App() {
                 <h3>One Bite Chikodi</h3>
                 <p>{r.address}</p>
                 <Directions primary />
+                <p><InstagramLink /></p>
               </div>
               <div className="contactcard">
                 <Clock3 />
@@ -450,6 +460,7 @@ export default function App() {
           <div>
             <b>Get in touch</b>
             <a href={r.tel}>{r.phone}</a>
+            <InstagramLink />
             <p>Daily · {hours}</p>
           </div>
         </div>
